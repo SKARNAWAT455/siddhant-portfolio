@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@layer theme {
+  :root {
+    --font-sans: 'Inter', sans-serif;
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #000000;
+  }
+
+  body {
+    @apply bg-black text-white antialiased overflow-x-hidden;
+    font-family: var(--font-sans);
+  }
+
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0a0a0a;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #333;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #555;
+  }
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 40px rgba(255, 255, 255, 0.1);
+  }
+
+  .glass-panel {
+    @apply bg-white/[0.03] backdrop-blur-xl border border-white/[0.05] shadow-2xl;
+  }
+
+  .cinematic-gradient {
+    background: radial-gradient(circle at center, rgba(30, 30, 40, 0.5) 0%, rgba(0, 0, 0, 1) 100%);
+  }
+}

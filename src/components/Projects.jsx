@@ -5,7 +5,7 @@ import { ChevronLeft, ChevronRight } from 'lucide-react';
 const projects = [
     {
         title: "Cryptaris",
-        date: "JULY 2026 — DEC 2025",
+        date: "DEC 2025 — JULY 2026",
         description: "An adaptive AI-driven cryptographic system for intelligent data security.",
         stack: ["Python", "AI", "Cryptography", "Data Analysis", "Security Systems"],
         images: [

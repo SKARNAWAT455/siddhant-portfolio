@@ -9,11 +9,12 @@ const projects = [
         description: "An adaptive AI-driven cryptographic system for intelligent data security.",
         stack: ["Python", "AI", "Cryptography", "Data Analysis", "Security Systems"],
         images: [
-            "/images/cryptaris/1.png",
-            "/images/cryptaris/2.png",
-            "/images/cryptaris/3.png",
-            "/images/cryptaris/4.png",
-            "/images/cryptaris/5.png"
+            "images/cryptaris/6.png",
+            "images/cryptaris/7.png",
+            "images/cryptaris/8.png",
+            "images/cryptaris/9.png",
+            "images/cryptaris/10.png",
+            "images/cryptaris/11.png"
         ]
     },
     {
@@ -22,11 +23,32 @@ const projects = [
         description: "A premium digital e-auction and intelligent asset trading platform.",
         stack: ["MERN", "System Design", "E-Auction", "Digital Marketplace"],
         images: [
-            "/images/vault/1.png",
-            "/images/vault/2.png",
-            "/images/vault/3.png",
-            "/images/vault/4.png",
-            "/images/vault/5.png"
+            "images/vault/1.png",
+            "images/vault/2.png",
+            "images/vault/8.png",
+            "images/vault/9.png",
+            "images/vault/10.png",
+            "images/vault/3.png",
+            "images/vault/4.png",
+            "images/vault/5.png"
+
+        ]
+    },
+    {
+        title: "Campus-Resolver",
+        date: "JUL 2026 - PRESENT",
+        description: "A system that aims to resolve all the campus problems in minutes",
+        stack: ["MERN", "System Design", "Management System", "Database"],
+        images: [
+            "images/CampusResolver/9.png",
+            "images/CampusResolver/2.png",
+            "images/CampusResolver/3.png",
+            "images/CampusResolver/4.png",
+            "images/CampusResolver/5.png",
+            "images/CampusResolver/6.png",
+            "images/CampusResolver/7.png",
+            "images/CampusResolver/8.png",
+            "images/CampusResolver/1.png"
         ]
     }
 ];

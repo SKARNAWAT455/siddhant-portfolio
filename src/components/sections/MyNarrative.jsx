@@ -25,7 +25,7 @@ const MyNarrative = () => {
                     >
                         <div className="aspect-[3/4] rounded-2xl overflow-hidden bg-zinc-900 border border-white/10 group">
                             <img
-                                src="/images/SiddhantImage.jpeg"
+                                src="images/SiddhantImage.jpeg"
                                 alt="Siddhant Karnawat"
                                 className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-500 scale-100 group-hover:scale-105 transition-transform"
                             />
@@ -56,7 +56,7 @@ const MyNarrative = () => {
                             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                                 <div className="p-4 bg-zinc-900/30 border border-white/5 rounded-xl hover:border-blue-500/30 transition-colors">
                                     <span className="block text-sm text-gray-500 mb-1 uppercase tracking-wider">Age</span>
-                                    <span className="text-white font-medium">20 Years</span>
+                                    <span className="text-white font-medium">21 Years</span>
                                     {/* Assuming approx age based on graduation year 2027 */}
                                 </div>
                                 <div className="p-4 bg-zinc-900/30 border border-white/5 rounded-xl hover:border-blue-500/30 transition-colors">

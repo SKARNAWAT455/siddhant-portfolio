@@ -5,22 +5,22 @@ const accolades = [
     {
         category: "Academics",
         items: [
-            { title: "Btech in Information Technology(ongoing)", org: "Vishwakarma Institute of Information Technology", year: "2023-2027", link: "/certificates/engineering-result.pdf" },
-            { title: "Diploma in Computer Science", org: "Technical Board", year: "2023", link: "/certificates/diploma-result.pdf" }
+            { title: "Btech in Information Technology(ongoing)", org: "Vishwakarma Institute of Information Technology", year: "2023-2027", link: "certificates/engineering-result.pdf" },
+            { title: "Diploma in Computer Science", org: "Technical Board", year: "2023", link: "certificates/diploma-result.pdf" }
         ]
     },
     {
         category: "Hackathons",
         items: [
-            { title: "Smart India Hackathon", org: "Govt of India", year: "2025", link: "/certificates/sih.pdf" },
-            { title: "AISSMS Tenet Hackathon (Finalist)", org: "AISSMS", year: "2025", link: "/certificates/aissms.pdf" }
+            { title: "Smart India Hackathon", org: "Govt of India", year: "2025", link: "certificates/sih.pdf" },
+            { title: "AISSMS Tenet Hackathon (Finalist)", org: "AISSMS", year: "2025", link: "certificates/aissms.pdf" }
         ]
     },
     {
         category: "Certifications",
         items: [
-            { title: "IBM Full Stack Development Certification", org: "IBM", year: "2025", link: "/certificates/ibm-fullstack.pdf" },
-            { title: "CCNA Network Certification", org: "Cisco", year: "2024", link: "/certificates/ccna.pdf" }
+            { title: "IBM Full Stack Development Certification", org: "IBM", year: "2025", link: "certificates/ibm-fullstack.pdf" },
+            { title: "CCNA Network Certification", org: "Cisco", year: "2024", link: "certificates/ccna.pdf" }
         ]
     }
 ];
